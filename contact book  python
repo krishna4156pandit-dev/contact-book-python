@@ -1,0 +1,23 @@
+# Contact Book in Python
+
+contacts = {}
+
+def show_menu():
+    print("\n===== CONTACT BOOK MENU =====")
+    print("1. Add Contact")
+    print("2. View All Contacts")
+    print("3. Search Contact")
+    print("4. Update Contact")
+    print("5. Delete Contact")
+    print("6. Exit")
+
+def add_contact():
+    name = input("Enter Name: ")
+    phone = input("Enter Phone Number: ")
+    email = input("Enter Email: ")
+    address = input("Enter Address: ")
+
+    contacts[name] = {
+        "Phone": phone,
+        "Email": email,
+        "Address":
